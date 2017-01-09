@@ -1,4 +1,3 @@
-### Getting Started
 
 To open SRM-MS data files;
 
