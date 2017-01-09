@@ -1,4 +1,3 @@
-### Viewing Transitions
 
 The `transition-method` allows you to view all the transitions which are in the object.
 
