@@ -1,5 +1,3 @@
-Plotting Transitions
----
 
 __sRm__ contains methods to allow the user to view graphical representations of SRM-MS data. 
 
