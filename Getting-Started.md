@@ -11,16 +11,16 @@ The `show-method` for the imported data returns basic file information.
 ```R
 > SRMdata
 
-File ID :  Calibrant-Mix-D2
+File ID :  BVW1AMD3
  
-Acquisition Date :  2016-04-02
+Acquisition Date :  2016-10-29
  
 Total Acquisition Time :  19.02 mins
  
 -----Transition Data-----
-78 SRM Transitions measured
-26 Unique Q1 (parent) Ions
-78 Unique Q3 (product) Ions
+99 SRM Transitions measured
+33 Unique Q1 (parent) Ions
+99 Unique Q3 (product) Ions
 ```
 
 The `meta-method` returns information on the instrument and data conversion processing.
@@ -28,8 +28,8 @@ The `meta-method` returns information on the instrument and data conversion proc
 ```R
 > meta(SRMdata)
 
-File ID :  Calibrant-Mix-D2
-
+File ID :  BVW1AMD3
+ 
 Instrument :  Thermo Electron instrument model
  
 Instrument Model :  TSQ Quantum Ultra EMR
