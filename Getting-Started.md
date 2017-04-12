@@ -3,7 +3,7 @@ To open SRM-MS data files;
 
 ```R
 library(sRm)
-SRMdata <- openSRMfile("filename.mzML")
+SRMdata <- openSRMfile(system.file("extdata/example_file.mzML",package = "sRm"))
 ```
 
 The `show-method` for the imported data returns basic file information. 
