@@ -29,6 +29,8 @@ The `meta-method` returns information on the instrument and data conversion proc
 > meta(SRMdata)
 
 File ID :  Calibrant-Mix-D2
+
+Instrument :  Thermo Electron instrument model
  
 Instrument Model :  TSQ Quantum Ultra EMR
  
