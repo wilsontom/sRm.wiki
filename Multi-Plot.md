@@ -9,7 +9,7 @@ By default the point of maximum intensity for each transition is where the defau
 
 The index's passed to `plotMulti` (__`idn`__) are simply the positions in the `SRMdata@peaks` of the desired transitions. 
 
-If character strings are passed the the `labels` argument, then these labels will be used instead of the default lables;
+If character strings are passed the the `labels` argument, then these labels will be used instead of the default labels;
 
 ```R
 plotMulti(SRMdata, idn = c(70:72), labels = c("B", "C", "A"))
